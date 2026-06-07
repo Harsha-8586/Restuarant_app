@@ -1,0 +1,9 @@
+{
+  "name": "restaurant-app",
+  "version": "1.0.0",
+  "description": "Restaurant Website using Node.js only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
